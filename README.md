@@ -311,7 +311,7 @@ in the text, not as a representation of geography. The maps in §8 are a
 demonstration of what happens when one tries to push it toward geography —
 the answer is "they quantify uncertainty rather than localise."
 
-## 7. Limitations and honest scope
+## 7. Limitations
 
 - **Zero-shot extraction.** No fine-tuning, no in-context examples; the
   numbers in §5 are a floor on what each backend model can do.

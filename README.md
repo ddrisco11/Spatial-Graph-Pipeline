@@ -1,5 +1,9 @@
 # Non-Locations as Locations: An ISO-Space Spatial Graph Pipeline for Prose
 
+<p>
+  <img src="assets/spatial-graph-card.png" alt="Spatial Graph illustrated card" width="100%" />
+</p>
+
 > A document-agnostic pipeline that reads any English prose text and emits an
 > ISO 24617-7-conformant graph of its spatial relations. Extraction is done
 > zero-shot by a small open LLM; the resulting triples are rewritten into
